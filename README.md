@@ -1,2 +1,2 @@
 # browser-pet-cat
-A cute pet cat to browse the internet and much more
+A cute desktop pet cat to browse the internet and much more
